@@ -106,3 +106,7 @@ oddoreven/
 ├── package.json
 └── tsconfig.json
 ```
+
+## Video de apresentação no Youtube:
+
+https://youtu.be/febPE-Zgx_w
